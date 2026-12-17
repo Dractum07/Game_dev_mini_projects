@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake Unite</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <!-- Phaser from CDN (no npm needed) -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+
+  <!-- Order matters: config and data first, then entities, then scenes, then main -->
+  <script src="src/config.js"></script>
+  <script src="src/data/snakeTypes.js"></script>
+  <script src="src/entities/Snake.js"></script>
+  <script src="src/entities/Food.js"></script>
+  <script src="src/systems/MagicOrbs.js"></script>
+  <script src="src/scenes/MenuScene.js"></script>
+  <script src="src/scenes/GameScene.js"></script>
+  <script src="src/scenes/GameOverScene.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
